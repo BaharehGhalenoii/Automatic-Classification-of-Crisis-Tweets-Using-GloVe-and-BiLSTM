@@ -15,6 +15,7 @@ This research proposes a deep learning approach combining Global Vectors for Wor
 Informative: Tweets containing useful information relevant to crisis response.
 Non-informative: Tweets that do not provide actionable or relevant crisis-related information.
 The proposed model is evaluated using the CrisisBench dataset and a Stratified 5-Fold Cross-Validation strategy.
+<br>
 🎯 Research Objectives
 The main objectives of this research are:
 Develop a deep learning model for binary classification of crisis-related tweets.
