@@ -15,7 +15,7 @@ This research proposes a deep learning approach combining Global Vectors for Wor
 Informative: Tweets containing useful information relevant to crisis response.
 Non-informative: Tweets that do not provide actionable or relevant crisis-related information.
 The proposed model is evaluated using the CrisisBench dataset and a Stratified 5-Fold Cross-Validation strategy.
-<br>
+<br><br>
 🎯 Research Objectives
 The main objectives of this research are:
 Develop a deep learning model for binary classification of crisis-related tweets.
@@ -24,6 +24,7 @@ Evaluate the proposed model on the CrisisBench dataset.
 Assess model stability using Stratified 5-Fold Cross-Validation.
 Analyze classification performance using multiple evaluation metrics.
 Examine the potential of deep learning for supporting crisis information management.
+<br><br>
 📊 Dataset
 CrisisBench is a benchmark collection of crisis-related social media datasets designed for humanitarian information processing.
 Dataset Property
@@ -41,6 +42,7 @@ Informative / Non-informative
 Data Type
 Crisis-related Twitter messages
 The research uses the English-language portion of CrisisBench for binary tweet classification.
+<br><br>
 ⚙️ Methodology
 The proposed methodology consists of several stages:
 1. Data Preprocessing
@@ -75,6 +77,7 @@ Optimizer: RMSprop
 Loss function: Binary Cross-Entropy
 Classification: Binary
 Evaluation: Stratified 5-Fold Cross-Validation
+<br><br>
 🏗 Model Architecture
           Input Tweets
                 |
@@ -126,6 +129,7 @@ Evaluation: Stratified 5-Fold Cross-Validation
         |               |
         v               v
     Informative     Non-informative
+<br><br>
 📈 Evaluation Strategy
 To evaluate the proposed model and examine its stability, Stratified 5-Fold Cross-Validation is employed.
 The dataset is divided into five folds while maintaining class distribution across the splits.
@@ -148,6 +152,7 @@ The research also investigates the performance of the proposed GloVe + BiLSTM ar
 GloVe + BiGRU-LSTM
 The comparison focuses on classification performance and model complexity.
 The study also discusses previous research while accounting for differences in datasets, classification tasks, and experimental protocols.
+<br><br>
 📌 Research Contributions
 The main contributions of this research include:
 Implementation of a GloVe-based BiLSTM architecture for binary classification of crisis-related tweets.
@@ -156,6 +161,7 @@ Application of Stratified 5-Fold Cross-Validation to assess model stability.
 Analysis of multiple classification metrics.
 Comparative evaluation with a more complex recurrent neural network architecture.
 Discussion of research limitations and potential directions for future work.
+<br><br>
 ⚠️ Research Limitations
 The study identifies several limitations:
 Only textual features are considered.
@@ -163,6 +169,7 @@ The experiments focus on English-language tweets.
 Transformer-based models such as BERT are not included in the experimental comparison.
 Ablation studies for hyperparameter optimization have not been conducted.
 The evaluation protocol differs from the official CrisisBench train/dev/test split.
+<br><br>
 🔮 Future Research Directions
 Potential extensions of this research include:
 Comparing BiLSTM with BERT, DistilBERT, and RoBERTa.
@@ -171,6 +178,7 @@ Extending the classification framework to multilingual crisis datasets.
 Applying transfer learning to emerging crisis events.
 Conducting ablation studies on model architecture and hyperparameters.
 Developing a real-time crisis tweet classification system.
+<br><br>
 🛠 Technologies & Research Areas
 Core Research Areas
 Natural Language Processing (NLP)
@@ -186,11 +194,13 @@ BiLSTM
 BiGRU-LSTM
 Stratified Cross-Validation
 Binary Classification
+<br><br>
 📚 References
 Pennington, J., Socher, R., & Manning, C. D. (2014). GloVe: Global Vectors for Word Representation. EMNLP 2014.
 Hochreiter, S., & Schmidhuber, J. (1997). Long Short-Term Memory. Neural Computation.
 Schuster, M., & Paliwal, K. K. (1997). Bidirectional Recurrent Neural Networks. IEEE Transactions on Signal Processing.
 Alam, F., Sajjad, H., Imran, M., & Ofli, F. (2021). CrisisBench: Benchmarking Crisis-related Social Media Datasets for Humanitarian Information Processing. ICWSM 2021.
+<br><br>
 👩‍💻 Researcher
 Bahareh Ghalenoii
 Research Interests:
